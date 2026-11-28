@@ -1,0 +1,95 @@
+[
+  {
+    "q": "What is Python?",
+    "expected": [
+      "programming language"
+    ]
+  },
+  {
+    "q": "Who created Python?",
+    "expected": [
+      "Guido van Rossum"
+    ]
+  },
+  {
+    "q": "When was Python created?",
+    "expected": [
+      "1991"
+    ]
+  },
+  {
+    "q": "What is Python used for?",
+    "expected": [
+      "web development"
+    ]
+  },
+  {
+    "q": "What does Python have?",
+    "expected": [
+      "dynamic typing",
+      "syntax"
+    ]
+  },
+  {
+    "q": "Is Python a programming language?",
+    "expected": [
+      "Yes"
+    ]
+  },
+  {
+    "q": "Is Python a snake?",
+    "expected": [
+      "No"
+    ]
+  },
+  {
+    "q": "Where is Amsterdam?",
+    "expected": [
+      "Netherlands",
+      "Europe"
+    ]
+  },
+  {
+    "q": "Is Amsterdam in Europe?",
+    "expected": [
+      "Yes"
+    ]
+  },
+  {
+    "q": "What causes memory leaks?",
+    "expected": [
+      "poor memory management"
+    ]
+  },
+  {
+    "q": "What does poor memory management cause?",
+    "expected": [
+      "memory leaks",
+      "slow performance"
+    ]
+  },
+  {
+    "q": "Who is Guido van Rossum?",
+    "expected": [
+      "Dutch programmer"
+    ]
+  },
+  {
+    "q": "What is a programming language?",
+    "expected": [
+      "formal language"
+    ]
+  },
+  {
+    "q": "Who invented the telephone?",
+    "expected": [
+      "don't know"
+    ]
+  },
+  {
+    "q": "What is the capital of France?",
+    "expected": [
+      "don't know"
+    ]
+  }
+]

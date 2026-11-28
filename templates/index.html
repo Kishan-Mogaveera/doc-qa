@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rule-based Document QA</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header><h1>Document Question Answering System</h1>
+<p>Knowledge base &middot; rules &middot; inference &middot; search &mdash; no NLP libraries, no RAG</p></header>
+<main>
+<section class="card"><h2>1. Document &rarr; Knowledge Base</h2>
+<textarea id="doc" rows="7" placeholder="Paste text here, or upload a .txt / .md / .pdf file"></textarea>
+<div class="row"><input type="file" id="file" accept=".txt,.md,.pdf">
+<button id="sample" class="ghost">Load sample</button><button id="build">Build Knowledge Base</button></div>
+<div id="stats" class="muted"></div><div id="kbwrap" class="scroll"></div></section>
+<section class="card"><h2>2. Ask a question</h2>
+<div class="row"><input id="q" placeholder="e.g. Where is Amsterdam?"><button id="ask">Ask</button></div>
+<div id="out"></div></section>
+<section class="card"><h2>3. Evaluation</h2>
+<button id="eval">Run test set</button><div id="evalout"></div></section>
+</main><script src="/static/app.js"></script></body></html>
